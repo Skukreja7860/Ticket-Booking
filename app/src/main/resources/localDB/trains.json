@@ -1,0 +1,38 @@
+[ {
+  "train_id" : "T1001",
+  "train_no" : "101",
+  "train_name" : "Express Dubai-London",
+  "seats" : [ [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 1, 1, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ] ],
+  "stations" : [ "Dubai", "France", "London", "Montreal" ],
+  "station_times" : {
+    "Dubai" : "23:00:00",
+    "France" : "01:00:30",
+    "London" : "01:30:59",
+    "Montreal" : "05:00:00"
+  },
+  "train_info" : "Train ID: T1001 Train No: 101 Train Name: Express Dubai-London"
+}, {
+  "train_id" : "T1002",
+  "train_no" : "102",
+  "train_name" : "Montreal-London Express",
+  "seats" : [ [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ] ],
+  "stations" : [ "Montreal", "London", "Paris" ],
+  "station_times" : {
+    "Montreal" : "05:00:00",
+    "London" : "09:00:00",
+    "Paris" : "12:00:00"
+  },
+  "train_info" : "Train ID: T1002 Train No: 102 Train Name: Montreal-London Express"
+}, {
+  "train_id" : "T1003",
+  "train_no" : "103",
+  "train_name" : "London-Paris Shuttle",
+  "seats" : [ [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ], [ 0, 0, 0, 0, 0, 0 ] ],
+  "stations" : [ "London", "Paris", "Berlin" ],
+  "station_times" : {
+    "London" : "08:00:00",
+    "Paris" : "12:00:00",
+    "Berlin" : "16:00:00"
+  },
+  "train_info" : "Train ID: T1003 Train No: 103 Train Name: London-Paris Shuttle"
+} ]
